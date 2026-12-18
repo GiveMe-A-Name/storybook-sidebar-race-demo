@@ -1,0 +1,25 @@
+{
+  "name": "storybook-sidebar-race-demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.13.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "repro": "node scripts/repro.mjs",
+    "control": "node scripts/repro.mjs --eager"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "2.3.10",
+    "@storybook/react": "11.0.7",
+    "puppeteer": "24.43.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "storybook": "11.0.7",
+    "storybook-builder-rsbuild": "4.0.1",
+    "storybook-react-rsbuild": "4.0.1",
+    "typescript": "5.9.3"
+  }
+}
